@@ -12,7 +12,7 @@
 It is a service for people who must see themselves with their clothes to select them. It is called DressYourself and is a web application that allows people to store and try on their clothes virtually. Unlike SimpleCloset and Wardrobe, our service allows people to see themselves wearing their clothes.
 
 ## 1.2. Product Vision Board
-<img align="center" width="1000" alt="Product Vision Board" src="https://imgur.com/lwxTJ0b.png"></img>
+<img align="center" width="1000" alt="Product Vision Board" src="./Images/PRODUCT VISION BOARD.png"></img>
 
 # 2. High-Picture Design
 
