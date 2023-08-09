@@ -1,5 +1,5 @@
 <h1 align="center">Meetings📣</h1>
-This page serves as the repository for all the gathered information from each weekly meeting. It's a progress history of our activities throughout each week until the project's completion. These weekly meetings were scheduled for Wednesdays. 
+This page works as the repository for all the gathered information from each weekly meeting. It's a progress history of our activities throughout each week until the project's completion. These weekly meetings were scheduled for Wednesdays. 
 
 # Content Table
 - [Weekly 1](#weekly-1)
