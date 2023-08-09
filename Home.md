@@ -5,11 +5,9 @@
 
 This project is a web product which allows people to store and to try their clothes on virtually. It's also a project for the Integrator Project 1 course at EAFIT university and It's divided in 4 deliverables.
 
-# Menu
+# Content Table
 
-- [Deliverable 1](#First-Derivable)
-
-# First Deliverable
-In the first part of the project, we focus on the project definition. Explaining all the project objectives, the scope, the product we are going to design, etc. [Link for the First Deliverable Page](https://github.com/JuanFelipeRestrepoBuitrago/DressYourself/wiki/First-Deliverable).
+- [Deliverable 1](https://github.com/JuanFelipeRestrepoBuitrago/DressYourself/wiki/First-Deliverable)
+- [Homeworks](https://github.com/JuanFelipeRestrepoBuitrago/DressYourself/wiki/Homeworks)
 
 
