@@ -4,7 +4,7 @@
 - [1. Product Vision](#1-product-vision)
 - [1.1. Product Vision](#11-product-vision)
 - [1.2 Product Vision Board](#12-product-vision-board)
-- [2. High Picture Design](#2-high-picture-design)
+- [2. High Level Design](#2-high-level-design)
 
 # 1. Product Vision
 
@@ -14,6 +14,8 @@ It is a service for people who must see themselves with their clothes to select 
 ## 1.2. Product Vision Board
 <img align="center" width="1000" alt="Product Vision Board" src="./Images/PRODUCT VISION BOARD.png"></img>
 
-# 2. High-Picture Design
+# 2. High-Level Design
+<img align="center" width="1000" alt="High-Level Design" src="./Images/PRODUCT VISION BOARD.png"></img>
+
 
 
