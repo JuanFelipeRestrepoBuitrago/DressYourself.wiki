@@ -11,3 +11,11 @@ The first week was covered from July 24<sup>th</sup> to July 28<sup>th</sup>. Ad
 ### What Did You Do Last Week?
 ### Did You Have any Problems?
 ### What are You Going to Do Next Week?
+## Tomás Pineda
+### What Did You Do Last Week?
+### Did You Have any Problems?
+### What are You Going to Do Next Week?
+## Kevin Quiroz
+### What Did You Do Last Week?
+### Did You Have any Problems?
+### What are You Going to Do Next Week?
