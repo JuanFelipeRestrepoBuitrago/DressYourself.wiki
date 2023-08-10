@@ -15,7 +15,7 @@ It is a service for people who must see themselves with their clothes to select 
 <img align="center" width="1000" alt="Product Vision Board" src="./Images/PRODUCT VISION BOARD.png"></img>
 
 # 2. High-Level Design
-<img align="center" width="1000" alt="High-Level Design" src="./Images/PRODUCT VISION BOARD.png"></img>
+<img align="center" width="1000" alt="High-Level Design" src="./Images/High level desing.png"></img>
 
 
 
