@@ -24,6 +24,11 @@
 ## 3.1 External Interfaces
 
 ## 3.2 Functions
+
+### FR01
+The system shall provide the user with the ability to upload pictures to the system from his files, gallery or capture the picture directly. 
+### FR02
+If a user wants to virtually try on his clothes, then the system should be able to join a user's picture of himself and his clothes.
 **FR01:** As a user, I want to be able to virtually try on my clothes to see if the outfit looks good on me. 
 
 **FR02:** As a user, I want to be able of storing clothes by category for easy and quick access to them.
