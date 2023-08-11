@@ -47,25 +47,17 @@ If a "generate random outfits" feature is implemented, the system could generate
 ### FR10
 In case a closet view is implemented, the system shall allow the user to view and delete any outfit in their closet that they have previously selected.
 ### FR11
-
-
-
-**FR07:** As a user, I want to be able to create an account for exclusive personal management.
-
-**FR08:** As a user, I want to be able to access to my own account to use it as I want. No one else can't access my account.
-
-**FR09:** As a user, I should be able to schedule and outfit for a specific days or specific days of the week.
-
-**FR10:** As a user, I want to make my outfits public or private, allowing others to see my own outfits if I want to. 
-
-**FR11:** As a user, I want to receive an email or a notification of my scheduled outfit in order to remember it. 
-
-**FR12:** As a user, I want to see recommendations of random outfit to use them or save them in my closet. 
-
-**FR13:** As a user, I want to be able to explore and see the people's public outfits.
-
-**FR14:** As a user, I want to save other people's public outfits or remove them from my closet for easy and quick access to them. 
-
-**FR15:**
-
+In case a user hasn't register in the system, the system shall provide the user with the ability to create an account.
+### FR12
+If the user has an account, the system shall provide the user with the ability to access their own account. No one must be able to access other users' account.
+### FR13
+If a calendar section is included, the system should provide the user with the ability to schedule an outfit for specific days of the week. 
+### FR14
+The system could grant the user the ability to make their outfits public or private at the moment they are saving a recommended outfit or create a new outfit. 
+### FR15
+If the ability to make an outfit public or private is implemented, the system could grant users the ability to explore and view other users' public outfits.
+### FR16
+In case the deadline for an outfit comes, the system could notify the user with the scheduled outfit for today through email, text messages or cellphone notifications.
+### FR17
+In case the "explore users' public outfits" feature is implemented, the system could provide users with the ability to save or remove those outfits from their closet.
 
