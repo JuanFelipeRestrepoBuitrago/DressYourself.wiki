@@ -22,24 +22,33 @@
 # 3. Specific Requirements
 
 ## 3.1 External Interfaces
+Our system might require using an external interface if we don't have the resources to run or the ability to develop AI models in our project. The external interface name is Stable Diffusion. We are planning to use this external interface to join pictures of people with clothes pictures in order to see people virtually trying on clothes. Stable Diffusion is an app which allows to generate images from text; nevertheless, ControlNet is a Stable Diffusion feature which allows to insert an image as a parameter to generate the new image. 
 
+We expect to have a success rate of 70% because is a very current and modern technology. We want to use it as an API, and we expect to send and receive images through it. 
 ## 3.2 Functions
-
 ### FR01
-The system shall provide the user with the ability to upload pictures to the system from his files, gallery or capture the picture directly. 
+The system shall provide the user with the ability to upload pictures to the system from their files, gallery or capture the picture directly. 
 ### FR02
-If a user wants to virtually try on his clothes, then the system should be able to join a user's picture of himself and his clothes.
-**FR01:** As a user, I want to be able to virtually try on my clothes to see if the outfit looks good on me. 
+If a user wants to virtually try on his clothes, then the system should be able to join a user's picture of themselves and their clothes.
+### FR03
+When a user presses the button to save an uploaded garment, the system shall have the ability to store it in the user's closet after requesting the user for the garment's features.
+### FR04
+In case a closet view is implemented, the system shall provide the user with the ability to view, use and delete their garments from the closet. 
+### FR05
+The system shall provide the user with the ability to create outfits with either stored or uploaded garments.
+### FR06
+In case an outfit creation feature is included, the system shall provide the user with the ability to store or save outfits in their closet after requesting the user for the outfit's features.
+### FR07
+While the user enables the feature, the system shall be capable of generating random outfits with the user's stored garments as daily recommendations.
+### FR08
+If a "generate random outfits" feature is included, then the system shall allow the user to generate random outfits after pressing a button.
+### FR09
+If a "generate random outfits" feature is implemented, the system could generate random outfits based on a user description or specification through natural language processing or a features form.
+### FR10
+In case a closet view is implemented, the system shall allow the user to view and delete any outfit in their closet that they have previously selected.
+### FR11
 
-**FR02:** As a user, I want to be able of storing clothes by category for easy and quick access to them.
 
-**FR03:** As a user, I want to be able to view and delete stored clothes to avoid accumulating unused items or to try them on. 
-
-**FR04:** As a user, I want to create outfits in order to see how clothes fit together.
-
-**FR05:** As a user, I want the system to generate a random outfit for me in case I don't want to create one.
-
-**FR06:** As a user, I want to be able to store, view and delete outfits for easy and quick access to them, and to avoid accumulating unused outfits.
 
 **FR07:** As a user, I want to be able to create an account for exclusive personal management.
 
