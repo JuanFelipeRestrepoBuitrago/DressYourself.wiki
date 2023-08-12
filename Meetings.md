@@ -15,12 +15,18 @@ The first week was covered from July 24<sup>th</sup> to July 28<sup>th</sup>. Ad
 ## What Did You Do Last Week?
 > Juan Felipe Restrepo
 - I looked for information about similar projects to ours. In addition, I was analyzing if the project was viable. 
+> Tomás Pineda
+- I investigate ideas similar to the one we wanted to develop. I found apps with similar features like Pureple, simpleCloset.
 ## Did You Have any Problems?
 > Juan Felipe Restrepo
 - None, I did find some similar projects. There is something worrying me, how to include or develop an AI which merges images.
+> Tomás Pineda
+- That there really wasn't a web application that had functions similar to what we want to create, therefore we didn't have a good reference.
 ## What are You Going to Do Next Week?
 > Juan Felipe Restrepo
 - I'm going to look for information about AIs which allow us to merge images. Someone recommended us to look for ControlNet and Stable Diffusion.
+> Tomás Pineda
+- I will focus on concretizing the ideas we have for the project to start getting down to work.
 
 <br>
 
@@ -31,12 +37,18 @@ The first week was covered from July 31<sup>st</sup> to August 4<sup>th</sup>. A
 ## What Did You Do Last Week?
 > Juan Felipe Restrepo
 - I did find some tutorial in how to use and install ControlNet and Stable Diffusion. 
+> Tomás Pineda
+- I started working on the Vision Board. 
 ## Did You Have any Problems?
 > Juan Felipe Restrepo
 - I'm wondering if we will be able to use these technologies. They required a high amount of performance resources, such as GPUs. 
+> Tomás Pineda
+- No problem during this week.
 ## What are You Going to Do Next Week?
 > Juan Felipe Restrepo
 - I'm going to try installing and using ControlNet and Stable Diffusion. 
+> Tomás Pineda
+- I will create some ideas of requirements that our project will have.
 <br>
 # Weekly 3
 ## Period of Time
@@ -45,12 +57,18 @@ The first week was covered from August 7<sup>th</sup> to August 11<sup>th</sup>.
 ## What Did You Do Last Week?
 > Juan Felipe Restrepo
 - I tried to install ControlNet and Stable Diffusion. Furthermore, I looked for to tutorials which teach me how to use ControlNet.
+> Tomás Pineda
+- I worked on the high level dising, this will give us a better perspectivo of how we want the platform to work. Also I started the first delivery.
 ## Did You Have any Problems?
 > Juan Felipe Restrepo
 - I couldn't install ControlNet and Stable Diffusion. I don't have enough GPU resources in my computer.
+> Tomás Pineda
+- Not really a problem but the first delivery was to long.
 ## What are You Going to Do Next Week?
 > Juan Felipe Restrepo
 - I'm going to start the Django project and the database modeling.
+> Tomás Pineda
+- As a group we will start the first platform coding approach.
 
 <br>
 
