@@ -58,4 +58,20 @@ If the ability to make an outfit public or private is implemented, the system co
 In case the deadline for an outfit comes, the system could notify the user with the scheduled outfit for today through email, text messages or cellphone notifications.
 ### FR17
 In case the "explore users' public outfits" feature is implemented, the system could provide users with the ability to save or remove those outfits from their closet.
+### FR18
+If the user wants to save time searching for a certain garment or outfit, the system shall provide users with the ability to search garments and outfits by words which are supposed to be in the product name or description.
+### FR19
+### FR20
+## 3.3 Usability Requirements
+### UR01
+The user interface shall provide the users with the ability to easily interact with itself.
+### UR02
+The system shall grant blind people the ability to use the application including accessibility methods as page voice reading or a voice guide which asks the user what to do.
+### UR03
+While generating the merged image with all the clothes on, the system shall guarantee users a maximum of 10 seconds waiting.
+### UR04
+While accessing and loading the application website, the system shall load the page in less than 2 seconds. 
+### UR05
+The user interface shall guarantee to have a beautiful and uncomplicated design. It shall be pleasant to see it.
+## 3.4 Performance Requirements
 
