@@ -22,9 +22,7 @@
 # 3. Specific Requirements
 
 ## 3.1 External Interfaces
-Our system might require using an external interface if we don't have the resources to run or the ability to develop AI models in our project. The external interface name is Stable Diffusion. We are planning to use this external interface to join pictures of people with clothes pictures in order to see people virtually trying on clothes. Stable Diffusion is an app which allows to generate images from text; nevertheless, ControlNet is a Stable Diffusion feature which allows to insert an image as a parameter to generate the new image. 
-
-We expect to have a success rate of 70% because is a very current and modern technology. We want to use it as an API, and we expect to send and receive images through it. 
+Our system or service doesn't require or use external interfaces. We are planning to include Diffusion Models inside our project, not as an external interface or API. 
 ## 3.2 Functions
 ### FR01
 The system shall provide the user with the ability to upload pictures to the system from their files, gallery or capture the picture directly. 
