@@ -56,6 +56,7 @@ The first week was covered from July 31<sup>st</sup> to August 4<sup>th</sup>. A
 > Kevin Quiroz
 - I will try to install on my laptop, ControlNet and Stable Diffusion.
 <br>
+
 # Weekly 3
 ## Period of Time
 The first week was covered from August 7<sup>th</sup> to August 11<sup>th</sup>. Additionally, this was the inaugural weekly meeting, and it was held on Wednesday, August 9<sup>th</sup>.
