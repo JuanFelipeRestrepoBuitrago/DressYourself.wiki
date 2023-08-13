@@ -36,6 +36,8 @@
 - At first, our main limitation is how to implement AI and that our computers do support its use correctly. It will also be a challenge to be able to connect the AI with the platform to be able to edit the images.
 ## 1.4 Definitions
 
+# 2. References
+-
 
 # 3. Specific Requirements
 
