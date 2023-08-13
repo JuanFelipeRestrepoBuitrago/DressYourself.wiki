@@ -36,19 +36,25 @@ The first week was covered from July 31<sup>st</sup> to August 4<sup>th</sup>. A
 
 ## What Did You Do Last Week?
 > Juan Felipe Restrepo
-- I did find some tutorial in how to use and install ControlNet and Stable Diffusion. 
+- I did find some tutorial on how to use and install ControlNet and Stable Diffusion. 
 > Tomás Pineda
 - I started working on the Vision Board. 
+> Kevin Quiroz
+- I joined the project and started receiving information about it.
 ## Did You Have any Problems?
 > Juan Felipe Restrepo
 - I'm wondering if we will be able to use these technologies. They required a high amount of performance resources, such as GPUs. 
 > Tomás Pineda
 - No problem during this week.
+> Kevin Quiroz
+- Quickly adapt to the idea of the project.
 ## What are You Going to Do Next Week?
 > Juan Felipe Restrepo
 - I'm going to try installing and using ControlNet and Stable Diffusion. 
 > Tomás Pineda
 - I will create some ideas of requirements that our project will have.
+> Kevin Quiroz
+- I will try to install on my laptop, ControlNet and Stable Diffusion.
 <br>
 # Weekly 3
 ## Period of Time
@@ -56,23 +62,27 @@ The first week was covered from August 7<sup>th</sup> to August 11<sup>th</sup>.
 
 ## What Did You Do Last Week?
 > Juan Felipe Restrepo
-- I tried to install ControlNet and Stable Diffusion. Furthermore, I looked for to tutorials which teach me how to use ControlNet.
+- I tried to install ControlNet and Stable Diffusion. Furthermore, I looked for to tutorials that teach me how to use ControlNet.
 > Tomás Pineda
-- I worked on the high level dising, this will give us a better perspectivo of how we want the platform to work. Also I started the first delivery.
+- I worked on the high-level design, this will give us a better perspective of how we want the platform to work. Also, I started the first delivery.
+> Kevin Quiroz
+- I understood the whole idea of the project and began to delve into the subject of it, also, I was able to install ControlNet and Stable Diffusion without any problem.
 ## Did You Have any Problems?
 > Juan Felipe Restrepo
 - I couldn't install ControlNet and Stable Diffusion. I don't have enough GPU resources in my computer.
 > Tomás Pineda
 - Not really a problem but the first delivery was to long.
+> Kevin Quiroz
+- I had no problems this week.
 ## What are You Going to Do Next Week?
 > Juan Felipe Restrepo
 - I'm going to start the Django project and the database modeling.
 > Tomás Pineda
 - As a group we will start the first platform coding approach.
+> Kevin Quiroz
+- I am going to start reviewing each of the models offered by artificial intelligence in order to choose the best option for the project.
 
 <br>
-
-
 
 # Weekly 4
 ## Period of Time
