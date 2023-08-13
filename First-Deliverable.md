@@ -133,9 +133,7 @@ Our system or service doesn't require or use external interfaces. We plan to inc
 
 **DC03:** Design should account for variations in browser rendering and behavior. Testing and optimizing the app to run smoothly on popular web browsers (eg Chrome, Firefox, Safari, Edge) to provide a consistent experience for all users.
 
-**DC04:** Optimizing the frontend (HTML, CSS, JavaScript) for performance by minimizing page load times, compressing and minifying files, using browser caching.
-
-**DC05:** Design a mechanism for users to provide feedback on the quality and relevance of AI-generated recommendations. Incorporate user feedback into the model's learning process to improve the accuracy of future suggestions.
+**DC04:** Design a mechanism for users to provide feedback on the quality and relevance of AI-generated recommendations. Incorporate user feedback into the model's learning process to improve the accuracy of future suggestions.
 
 # 4. Video
 -
