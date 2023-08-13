@@ -28,13 +28,13 @@
 - This application will be called DressYourSelf, it will be easy to use for any user. The user will enter from his device through a browser and will login the platform registering his data. Later he will have the possibility to simulate a virtual closet by using a photo of himself and the clothes he wants to try on. This will not only save the user time but will also allow them to try outfits without being in front of their closet in a very fun and innovative way. 
 ## 1.3 Product Overview
 - Going into more detail, our framework will be Django and we will rely on Python to achieve certain specific operations. HTML will be a crucial part of our project since it will allow us an easy creation of our website. We will also rely on an AI called ControlaNet and specialized StableDifussion to modify photos in a very precise way.
-## 1.3.1 Product Prospective
+### 1.3.1 Product Prospective
 -
-## 1.3.2 Product Functions
+### 1.3.2 Product Functions
 -
-## 1.3.3 User Characteristics
+### 1.3.3 User Characteristics
 - The main group we want to reach is young people. These are characterized by having extensive knowledge in the use of technology which would not limit us so much in the complexity of the platform, in the same way its design will be very intuitive which will allow people beyond the desired group to interact with our product.
-## 1.3.4 Limitations
+### 1.3.4 Limitations
 - At first, our main limitation is how to implement AI and that our computers do support its use correctly. It will also be a challenge to be able to connect the AI with the platform to be able to edit the images.
 ## 1.4 Definitions
 
