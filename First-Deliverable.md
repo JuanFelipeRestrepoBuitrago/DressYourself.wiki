@@ -88,8 +88,6 @@ Our system or service doesn't require or use external interfaces. We plan to inc
 
 **FR22:** The system should have a user-friendly onboarding process to guide new users through the functionalities and features of the application.
 
-**FR23:** If the application is accessible through a website, the system should ensure responsive design for optimal user experience across different devices and screen sizes.
-
 
 ## 3.3 Usability Requirements
 **UR01:** The user interface shall provide the users with the ability to interact with themselves easily.
@@ -102,9 +100,18 @@ Our system or service doesn't require or use external interfaces. We plan to inc
 
 **UR05:** The user interface shall guarantee to have a beautiful and uncomplicated design. It shall be pleasant to see it.
 
-## 3.4 Performance Requirements
--
+**UR06:** If the application is accessible through a website, the system should ensure responsive design for optimal user experience across different devices and screen sizes.
 
+## 3.4 Performance Requirements
+**PR01:** The system shall have the ability to support one hundred simultaneous users running the application.  
+
+**PR02:** The system should allow fifty database transactions per second and twenty-five simultaneous database transactions for both normal and peak workload conditions. 
+
+**PR03:** The system shall handle a variety of information about clothes as: image, description, name, and category and for each user the system shall be able to store a maximum of one thousand articles between clothes and outfits.
+
+**PR04:** The system shall guarantee users personal data security preventing data hacking and other users' invasion of personal information without the consent of the current user.
+
+**PR05:** The system could guarantee its usage with a minimum network speed of fifteen Mbps.
 ## 3.5 Logical Database Requirements
 -
 
