@@ -116,16 +116,37 @@ Our system or service doesn't require or use external interfaces. We plan to inc
 **PR05:** The system could guarantee its usage with a minimum network speed of fifteen Mbps.
 
 ## 3.5 Logical Database Requirements
-**LDR01:** The database should store user profiles containing personal information and clothing preferences. It should allow users to update their preferences and information as needed.
-
-**LDR02:** The database should store information about individual garments, including images, descriptions, categories, and associated metadata. It should also store data about created outfits, including the garments used and user-specific customization.
-
-**LDR03:** The database should establish a relationship between users and the garments and outfits in their closets, allowing users to easily retrieve, modify, and delete items in their collection.
-
-**LDR04:** The database should store user feedback and interactions with recommended outfits, including ratings, reviews, and any adjustments users make to the suggested outfits.
-
-**LDR05:** The database should maintain a log of user interactions, including outfit selections, modifications, deletions, and searches. This history will help personalize recommendations and provide insights into user behavior.
-
+### LDR01
+The system shall handle the following datatypes for the following entities:
+- **User:** name, a string with the user's name and it's obligatory; last name, a string with the user's last name and it's mandatory; email, a string which contains the user email and its mandatory; username, a string with the user's username which is optional; password, a string that contains the user's account password and is mandatory.
+- **Garment:** name, a string with the garment's name and it's obligatory; description, a short text with the garment's description which is optional; image, an image containing the garment and it's mandatory; category, a string which specifies the garment's category and is mandatory.
+- Outfit: name, a string with the outfit's name and it's obligatory; description, a short text with the outfit's description which is optional; image, an image of the user wearing the selected clothes which is mandatory; category, a string which specifies the outfit's category and is mandatory.
+- **Image Generator:** clothes images, images containing the clothes the users want their pictures to wear; user image, a full body user picture to edit and put the clothes on; details, specific data to generate the image as: age and gender. All this data is mandatory.
+### LDR02
+The system shall use the previous data in the following cases:
+- **User:** when users are signing up and logging in.
+- **Garment:** when a user is uploading, visualizing, or deleting a garment. 
+- **Outfit:** when a user is saving, visualizing, or deleting an outfit.
+- **Image Generator:** when a user wants to virtually try on a set of clothes.
+### LDR03
+The system shall allow the following entities to access that data:
+- **User:** if the public option is allowed then everyone should be able to visualize the user data, but only that user can modify it or delete it.
+- **Garment:** if the public option is allowed then everyone should be able to visualize the user data, but only that user can modify it or delete it.
+- **Outfit:** if the public option is allowed then everyone should be able to visualize the user data, but only that user can modify it or delete it.
+- **Image Generator:** just the user that is currently using it, can access that data, modify it or delete it. Nevertheless, this data is temporal, if the user doesn't save the outfit or image in their account then that data will be lost.
+### LDR04
+The system shall have the following entities and relationships:
+- **User:** it will have the data of a user specified previously as attributes.
+- **Garment:** it will have the data of a garment specified previously as attributes.
+- **Outfit:** it will have the data of an outfit specified previously as attributes.
+- **Relationships:** the user have one or more garments. The user has one or more outfits. An outfit is made up of several garments and a garment is included in several outfits. This last relationship will generate a new entity, Outfits-Garments.
+- **Outfits-Garments:** This entity is known as a weak entity and its purpose is to relate outfits with garments. It will have the code of a garment and an outfit that are related.
+### LDR05
+The system shall have the following integrity constraints:
+- **User:** it will have a primary key, which will be a unique integer code that can't be null. The name, last name, email and password will have the "not null" constraint and the username not. 
+- Garment: it will have a primary key, which will be a unique integer code that can't be null. The name, image and category will have the "not null" constraint, meanwhile the description not. Additionally, it will have an integer field which is the foreign key to relate the garment with a user as its owner. 
+- **Outfit:** it will have a primary key, which will be a unique integer code that can't be null. The name, image and category will have the "not null" constraint, meanwhile the description not. Additionally, it will have an integer field which is the foreign key to relate the garment with a user as its owner. 
+- **Outfits-Garments:** it will have a primary key, which will be a unique integer code that can't be null. It will have two foreign keys, one for the related garment and another for the related outfit. Additionally, it will have a unique index composed of both foreign keys, the garment's and the outfit's.
 ## 3.6 Design Constraints
 **DC01:** The application's design and development must adhere to the compatibility constraints of Django and MySQL. This includes selecting libraries, frameworks, and tools that are well-supported and compatible with both platforms.
 
