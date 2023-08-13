@@ -127,7 +127,15 @@ Our system or service doesn't require or use external interfaces. We plan to inc
 **LDR05:** The database should maintain a log of user interactions, including outfit selections, modifications, deletions, and searches. This history will help personalize recommendations and provide insights into user behavior.
 
 ## 3.6 Design Constraints
--
+**DC01:** The application's design and development must adhere to the compatibility constraints of Django and MySQL. This includes selecting libraries, frameworks, and tools that are well-supported and compatible with both platforms.
+
+**DC02:** The design should take into account the scalability constraints of both Django and MySQL to ensure that the application can handle increasing user loads and data volume. Proper caching mechanisms, load balancing, and asynchronous processing should be considered.
+
+**DC03:** Design should account for variations in browser rendering and behavior. Testing and optimizing the app to run smoothly on popular web browsers (eg Chrome, Firefox, Safari, Edge) to provide a consistent experience for all users.
+
+**DC04:** Optimizing the frontend (HTML, CSS, JavaScript) for performance by minimizing page load times, compressing and minifying files, using browser caching.
+
+**DC05:** Design a mechanism for users to provide feedback on the quality and relevance of AI-generated recommendations. Incorporate user feedback into the model's learning process to improve the accuracy of future suggestions.
 
 # 4. Video
 -
