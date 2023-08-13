@@ -39,7 +39,10 @@
 ## 1.4 Definitions
 
 # 2. References
--
+- [Diffusion Models](https://www.marktechpost.com/2023/07/22/what-did-you-feed-on-this-ai-model-can-extract-training-data-from-diffusion-models/#:~:text=Diffusion%20models%2C%20also%20known%20as%20denoising%20diffusion%20models%2C,them%20to%20be%20easier%20to%20scale%20and%20control.)
+- [Stable Diffusion](https://tecnoguia.net/stable-diffusion/)
+- [How to Install Stable Diffusion](https://stable-diffusion-art.com/install-mac/)
+- [How to Install ControlNet](https://stable-diffusion-art.com/controlnet/)
 
 # 3. Specific Requirements
 
