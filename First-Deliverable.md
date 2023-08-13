@@ -112,8 +112,17 @@ Our system or service doesn't require or use external interfaces. We plan to inc
 **PR04:** The system shall guarantee users personal data security preventing data hacking and other users' invasion of personal information without the consent of the current user.
 
 **PR05:** The system could guarantee its usage with a minimum network speed of fifteen Mbps.
+
 ## 3.5 Logical Database Requirements
--
+**LDR01:** The database should store user profiles containing personal information and clothing preferences. It should allow users to update their preferences and information as needed.
+
+**LDR02:** The database should store information about individual garments, including images, descriptions, categories, and associated metadata. It should also store data about created outfits, including the garments used and user-specific customization.
+
+**LDR03:** The database should establish a relationship between users and the garments and outfits in their closets, allowing users to easily retrieve, modify, and delete items in their collection.
+
+**LDR04:** The database should store user feedback and interactions with recommended outfits, including ratings, reviews, and any adjustments users make to the suggested outfits.
+
+**LDR05:** The database should maintain a log of user interactions, including outfit selections, modifications, deletions, and searches. This history will help personalize recommendations and provide insights into user behavior.
 
 ## 3.6 Design Constraints
 -
