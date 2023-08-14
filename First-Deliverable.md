@@ -29,7 +29,7 @@
 ## 1.3 Product Overview
 - Going into more detail, our framework will be Django and we will rely on Python to achieve certain specific operations. HTML will be a crucial part of our project since it will allow us an easy creation of our website. We will also rely on an AI called ControlaNet and specialized StableDifussion to modify photos in a very precise way.
 ### 1.3.1 Product Prespective
--
+- The project that we are going to develop will not depend on any external platform, much less will it be part of a larger platform. Here it is important to clarify that the artificial intelligence that we want to use will be achieved with the use of diffusion models but not APIs.
 ### 1.3.2 Product Functions
 - When we are talking about the main capabilities of our system, we are talking about being able to register a user with their personal data and that they can upload images of both themselves and clothes, so they can try them on and organize their virtual closet.
 ### 1.3.3 User Characteristics
@@ -37,15 +37,15 @@
 ### 1.3.4 Limitations
 - At first, our main limitation is how to implement AI and that our computers do support its use correctly. It will also be a challenge to be able to connect the AI with the platform to be able to edit the images.
 ## 1.4 Definitions
-- ControlNet: Es una estructura de red neuronal que sirve para controlar modelos de difusión ya pre entrenados. 
+- ControlNet: It is a neural network structure that is used to control already pre-trained diffusion models.
 
-- Django: Un marco de desarrollo web de código abierto basado en Python que facilita la creación de aplicaciones web robustas y escalables.
+- Django: An open source, Python-based web development framework that makes it easy to build robust and scalable web applications.
 
-- IA (Inteligencia Artificial): La simulación de procesos de inteligencia humana mediante sistemas informáticos, incluyendo el aprendizaje automático y la toma de decisiones.
+- AI (Artificial Intelligence): The simulation of human intelligence processes through computer systems, including machine learning and decision making.
 
-- Stable Diffusion: Es un modelo de inteligencia artificial diseñada para crear imágenes a partir de texto.
+- Stable Diffusion: It is an artificial intelligence model designed to create images from text.
 
-- Modelo de difusión: En el contexto de aprendizaje automático es un modelo generativo de datos que permite generación de imágenes y contenido.
+- Diffusion model: In the context of machine learning it is a generative data model that allows generation of images and content.
 
 # 2. References
 - [Diffusion Models](https://www.marktechpost.com/2023/07/22/what-did-you-feed-on-this-ai-model-can-extract-training-data-from-diffusion-models/#:~:text=Diffusion%20models%2C%20also%20known%20as%20denoising%20diffusion%20models%2C,them%20to%20be%20easier%20to%20scale%20and%20control.)
