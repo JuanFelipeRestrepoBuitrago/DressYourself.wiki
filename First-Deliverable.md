@@ -31,16 +31,20 @@
 ### 1.3.1 Product Prespective
 -
 ### 1.3.2 Product Functions
-- When talking about the main capabilities of our system, we are talking about being able to register a user with their personal data and that they can upload images of both themselves and clothes, so they can try them on and organize their virtual closet.
+- When we are talking about the main capabilities of our system, we are talking about being able to register a user with their personal data and that they can upload images of both themselves and clothes, so they can try them on and organize their virtual closet.
 ### 1.3.3 User Characteristics
 - The main group we want to reach is young people. These are characterized by having extensive knowledge in the use of technology which would not limit us so much in the complexity of the platform, in the same way its design will be very intuitive which will allow people beyond the desired group to interact with our product.
 ### 1.3.4 Limitations
 - At first, our main limitation is how to implement AI and that our computers do support its use correctly. It will also be a challenge to be able to connect the AI with the platform to be able to edit the images.
 ## 1.4 Definitions
 - ControlNet: Es una estructura de red neuronal que sirve para controlar modelos de difusión ya pre entrenados. 
+
 - Django: Un marco de desarrollo web de código abierto basado en Python que facilita la creación de aplicaciones web robustas y escalables.
+
 - IA (Inteligencia Artificial): La simulación de procesos de inteligencia humana mediante sistemas informáticos, incluyendo el aprendizaje automático y la toma de decisiones.
+
 - Stable Diffusion: Es un modelo de inteligencia artificial diseñada para crear imágenes a partir de texto.
+
 - Modelo de difusión: En el contexto de aprendizaje automático es un modelo generativo de datos que permite generación de imágenes y contenido.
 
 # 2. References
