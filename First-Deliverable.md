@@ -72,7 +72,7 @@ Our system or service doesn't require or use external interfaces. We plan to inc
 
 **FR07:** While the user enables the feature, the system shall be capable of generating random outfits with the user's stored garments as daily recommendations.
 
-**FR08:** If a "generate random outfits" feature is included, then the system shall allow the user to generate random outfits after pressing a button.
+**FR08:** The system shall allow the user to generate random outfits after pressing a button.
 
 **FR09:** If a "generate random outfits" feature is implemented, the system could generate random outfits based on a user description or specification through natural language processing or a features form.
 
