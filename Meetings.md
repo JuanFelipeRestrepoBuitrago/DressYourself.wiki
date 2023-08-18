@@ -90,7 +90,13 @@ The first week was covered from August 7<sup>th</sup> to August 11<sup>th</sup>.
 The first week was covered from August 14<sup>th</sup> to August 18<sup>th</sup>. Additionally, this was the inaugural weekly meeting, and it was held on Wednesday, August 16<sup>th</sup>.
 
 ## What Did You Do Last Week?
+> Juan Felipe Restrepo 
+- I did create the Django project and I started the database modeling.
 ## Did You Have any Problems?
+> Juan Felipe Restrepo
+- I was unsure whether to use MySQL or SQLite to manage the image storage, and what the best way to store them is.
 ## What are You Going to Do Next Week?
+> Juan Felipe Restrepo
+- I'm going to finish the project models and start to make the login requirement.
 
 <br>
