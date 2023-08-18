@@ -11,4 +11,8 @@ This project is a web product which allows people to store and to try their clot
 - [Homeworks](https://github.com/JuanFelipeRestrepoBuitrago/DressYourself/wiki/Homeworks)
 - [Meetings](https://github.com/JuanFelipeRestrepoBuitrago/DressYourself/wiki/Meetings)
 
+# Creators
+
+- [Juan Felipe Restrepo Buitrago](https://github.com/JuanFelipeRestrepoBuitrago)
+
 
