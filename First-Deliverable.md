@@ -130,7 +130,7 @@ Our system or service doesn't require or use external interfaces. We plan to inc
 ## 3.5 Logical Database Requirements
 ### LDR01
 The system shall handle the following datatypes for the following entities:
-- **User:** name, a string with the user's name and it's obligatory; last name, a string with the user's last name and it's mandatory; email, a string which contains the user email and its mandatory; username, a string with the user's username which is optional; password, a string that contains the user's account password and is mandatory.
+- **User:** name, a string with the user's name and it's obligatory; last name, a string with the user's last name and it's mandatory; email, a string which contains the user email and its mandatory; username, a string with the user's username which is mandatory; password, a string that contains the user's account password and is mandatory.
 - **Garment:** name, a string with the garment's name and it's obligatory; description, a short text with the garment's description which is optional; image, an image containing the garment and it's mandatory; category, a string which specifies the garment's category and is mandatory.
 - Outfit: name, a string with the outfit's name and it's obligatory; description, a short text with the outfit's description which is optional; image, an image of the user wearing the selected clothes which is mandatory; category, a string which specifies the outfit's category and is mandatory.
 - **Image Generator:** clothes images, images containing the clothes the users want their pictures to wear; user image, a full body user picture to edit and put the clothes on; details, specific data to generate the image as: age and gender. All this data is mandatory.
