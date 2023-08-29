@@ -106,19 +106,22 @@ The first week was covered from August 14<sup>th</sup> to August 18<sup>th</sup>
 - I will start other requirements that are important.
 # Weekly 5
 ## Period of Time
-The first week was covered from August 21<sup>th</sup> to August 25<sup>th</sup>. Additionally, this was the inaugural weekly meeting, and it was held on Wednesday, August 16<sup>th</sup>.
+The first week was covered from August 21<sup>th</sup> to August 25<sup>th</sup>. Additionally, this was the inaugural weekly meeting, and it was held on Wednesday, August 23<sup>rd</sup>.
 ## What Did You Do Last Week?
 > Juan Felipe Restrepo 
+- I began working on the login section or login requirement, but I discussed with Tomás, and we agreed that I am going to handle the 'add garments{ requirement.
 
 ## Did You Have any Problems?
 > Juan Felipe Restrepo
+- No, I didn't encounter any problem.
 
 ## What are You Going to Do Next Week?
 > Juan Felipe Restrepo
+- I'm going to work on the 'add garments' requirement
 
 # Weekly 6
 ## Period of Time
-The first week was covered from August 28<sup>th</sup> to September 1<sup>th</sup>. Additionally, this was the inaugural weekly meeting, and it was held on Wednesday, August 16<sup>th</sup>.
+The first week was covered from August 28<sup>th</sup> to September 1<sup>th</sup>. Additionally, this was the inaugural weekly meeting, and it was held on Wednesday, August 30<sup>th</sup>.
 ## What Did You Do Last Week?
 > Juan Felipe Restrepo 
 
