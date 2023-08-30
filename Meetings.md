@@ -94,16 +94,23 @@ The first week was covered from August 14<sup>th</sup> to August 18<sup>th</sup>
 - I did create the Django project and I started the database modeling.
 > Tomas Pineda
 - I worked on the user registration including login, logout and signin.
+> Kevin Quiroz
+- I worked on the requirement to upload images.
 ## Did You Have any Problems?
 > Juan Felipe Restrepo
 - I was unsure whether to use MySQL or SQLite to manage the image storage, and what the best way to store them is.
 > Tomas Pineda
-- I had problems with the conection to github.
+- I had problems with the conection to GitHub.
+> Kevin Quiroz
+- I had problems with the python virtual environment.
 ## What are You Going to Do Next Week?
 > Juan Felipe Restrepo
 - I'm going to finish the project models and start to make the login requirement.
 > Tomas Pineda
 - I will start other requirements that are important.
+> Kevin Quiroz
+- I will start working on another requirement and do some more research on ControlNet.
+
 # Weekly 5
 ## Period of Time
 The first week was covered from August 21<sup>th</sup> to August 25<sup>th</sup>. Additionally, this was the inaugural weekly meeting, and it was held on Wednesday, August 23<sup>rd</sup>.
