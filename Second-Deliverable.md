@@ -13,6 +13,8 @@
 
 ## 1.1 Deployment Diagram
 
+<p align="center"><a href="https://miro.com/app/board/uXjVMp1FiHc=/?share_link_id=727724497090"><img align="center" alt="Data Models" src="./Images/Deployment Diagram.jpg"></img></a></p>
+
 ## 1.2 Component Diagram
 
 ## 1.3 Data Model
