@@ -117,14 +117,19 @@ The first week was covered from August 21<sup>th</sup> to August 25<sup>th</sup>
 ## What Did You Do Last Week?
 > Juan Felipe Restrepo 
 - I began working on the login section or login requirement, but I discussed with Tomás, and we agreed that I am going to handle the 'add garments{ requirement.
+> Tomas Pineda
+- I finish all the user registration and work a little on the main page where we created the navigation within the web.
 
 ## Did You Have any Problems?
 > Juan Felipe Restrepo
 - No, I didn't encounter any problem.
-
+> Tomas Pineda
+- I had a big problem with the connection of my branch to the main.
 ## What are You Going to Do Next Week?
 > Juan Felipe Restrepo
 - I'm going to work on the 'add garments' requirement
+> Tomas Pineda
+- I will work on the home page and start other important requirements.
 
 # Weekly 6
 ## Period of Time
