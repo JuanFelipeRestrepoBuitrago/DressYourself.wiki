@@ -16,6 +16,7 @@
 <p align="center"><a href="https://miro.com/app/board/uXjVMp1FiHc=/?share_link_id=727724497090"><img align="center" alt="Data Models" src="./Images/Deployment Diagram.jpg"></img></a></p>
 
 ## 1.2 Component Diagram
+![Captura de pantalla (103)](https://github.com/JuanFelipeRestrepoBuitrago/DressYourself/assets/104210520/7c54e0b6-f373-4134-a53c-25d970f0f544)
 
 ## 1.3 Data Model
 
