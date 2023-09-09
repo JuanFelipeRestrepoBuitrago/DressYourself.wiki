@@ -101,7 +101,7 @@ The week was covered from August 14<sup>th</sup> to August 18<sup>th</sup>. Addi
 > Tomas Pineda
 - I worked on the user registration including login, logout and signin.
 > Kevin Quiroz
-- 
+- I found several models, but ControlNet from StableDifussion caught my attention.
 ## Did You Have any Problems?
 > Juan Felipe Restrepo
 - I was unsure whether to use MySQL or SQLite to manage the image storage, and what the best way to store them is.
