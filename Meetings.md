@@ -6,6 +6,12 @@ This page works as the repository for all the gathered information from each wee
 - [Weekly 2](#weekly-2)
 - [Weekly 3](#weekly-3)
 - [Weekly 4](#weekly-4)
+- [Weekly 5](#weekly-5)
+- [Weekly 6](#weekly-6)
+- [Weekly 7](#weekly-7)
+
+
+
 
 
 # Weekly 1
@@ -32,7 +38,7 @@ The first week was covered from July 24<sup>th</sup> to July 28<sup>th</sup>. Ad
 
 # Weekly 2
 ## Period of Time
-The first week was covered from July 31<sup>st</sup> to August 4<sup>th</sup>. Additionally, this was the inaugural weekly meeting, and it was held on Wednesday, August 3 <sup>rd</sup>.
+The week was covered from July 31<sup>st</sup> to August 4<sup>th</sup>. Additionally, this was the inaugural weekly meeting, and it was held on Wednesday, August 3 <sup>rd</sup>.
 
 ## What Did You Do Last Week?
 > Juan Felipe Restrepo
@@ -59,7 +65,7 @@ The first week was covered from July 31<sup>st</sup> to August 4<sup>th</sup>. A
 
 # Weekly 3
 ## Period of Time
-The first week was covered from August 7<sup>th</sup> to August 11<sup>th</sup>. Additionally, this was the inaugural weekly meeting, and it was held on Wednesday, August 9<sup>th</sup>.
+The week was covered from August 7<sup>th</sup> to August 11<sup>th</sup>. Additionally, this was the inaugural weekly meeting, and it was held on Wednesday, August 9<sup>th</sup>.
 
 ## What Did You Do Last Week?
 > Juan Felipe Restrepo
@@ -87,7 +93,7 @@ The first week was covered from August 7<sup>th</sup> to August 11<sup>th</sup>.
 
 # Weekly 4
 ## Period of Time
-The first week was covered from August 14<sup>th</sup> to August 18<sup>th</sup>. Additionally, this was the inaugural weekly meeting, and it was held on Wednesday, August 16<sup>th</sup>.
+The week was covered from August 14<sup>th</sup> to August 18<sup>th</sup>. Additionally, this was the inaugural weekly meeting, and it was held on Wednesday, August 16<sup>th</sup>.
 
 ## What Did You Do Last Week?
 > Juan Felipe Restrepo 
@@ -95,14 +101,14 @@ The first week was covered from August 14<sup>th</sup> to August 18<sup>th</sup>
 > Tomas Pineda
 - I worked on the user registration including login, logout and signin.
 > Kevin Quiroz
-- I worked on the requirement to upload images.
+- 
 ## Did You Have any Problems?
 > Juan Felipe Restrepo
 - I was unsure whether to use MySQL or SQLite to manage the image storage, and what the best way to store them is.
 > Tomas Pineda
-- I had problems with the conection to GitHub.
+- I had problems with the connection to GitHub.
 > Kevin Quiroz
-- I had problems with the python virtual environment.
+- I had problems with the Python virtual environment.
 ## What are You Going to Do Next Week?
 > Juan Felipe Restrepo
 - I'm going to finish the project models and start to make the login requirement.
@@ -113,39 +119,57 @@ The first week was covered from August 14<sup>th</sup> to August 18<sup>th</sup>
 
 # Weekly 5
 ## Period of Time
-The first week was covered from August 21<sup>th</sup> to August 25<sup>th</sup>. Additionally, this was the inaugural weekly meeting, and it was held on Wednesday, August 23<sup>rd</sup>.
+The week was covered from August 21<sup>th</sup> to August 25<sup>th</sup>. Additionally, this was the inaugural weekly meeting, and it was held on Wednesday, August 23<sup>rd</sup>.
 ## What Did You Do Last Week?
 > Juan Felipe Restrepo 
-- I began working on the login section or login requirement, but I discussed with Tomás, and we agreed that I am going to handle the 'add garments{ requirement.
+- I began working on the login section or login requirement, but I discussed with Tomás, and we agreed that I am going to handle the 'add garments' requirement.
 > Tomas Pineda
 - I finish all the user registration and work a little on the main page where we created the navigation within the web.
+> Kevin Quiroz
+- I started researching ControlNet models and started the requirement to upload images.
 
 ## Did You Have any Problems?
 > Juan Felipe Restrepo
 - No, I didn't encounter any problem.
 > Tomas Pineda
 - I had a big problem with the connection of my branch to the main.
+> Kevin Quiroz
+- No, I had no problems.
 ## What are You Going to Do Next Week?
 > Juan Felipe Restrepo
 - I'm going to work on the 'add garments' requirement
 > Tomas Pineda
 - I will work on the home page and start other important requirements.
-
+> Kevin Quiroz
+- I will continue working on the requirement to upload images.
 # Weekly 6
 ## Period of Time
-The first week was covered from August 28<sup>th</sup> to September 1<sup>th</sup>. Additionally, this was the inaugural weekly meeting, and it was held on Wednesday, August 30<sup>th</sup>.
+The week was covered from August 28<sup>th</sup> to September 1<sup>th</sup>. Additionally, this was the inaugural weekly meeting, and it was held on Wednesday, August 30<sup>th</sup>.
 ## What Did You Do Last Week?
 > Juan Felipe Restrepo 
-
+-
+> Tomas Pineda
+-
+> Kevin Quiroz
+- I finished the requirement to upload images.
 ## Did You Have any Problems?
-> Juan Felipe Restrepo
-
+> Juan Felipe Restrepo 
+-
+> Tomas Pineda
+-
+> Kevin Quiroz
+- I had some problems making my requirement responsive.
 ## What are You Going to Do Next Week?
-> Juan Felipe Restrepo
+> Juan Felipe Restrepo 
+-
+> Tomas Pineda
+-
+> Kevin Quiroz
+- I'm going to start working a little on the visual part of the page.
 
 # Weekly 7
 ## Period of Time
-The first week was covered from September 4<sup>th</sup> to September 8<sup>th</sup>. Additionally, this was the inaugural weekly meeting, and it was held on Wednesday, August 16<sup>th</sup>.
+The week was covered from September 4<sup>th</sup> to September 8<sup>th</sup>. Additionally, this was the inaugural weekly meeting, and it was held on Wednesday, August 16<sup>th</sup>.
 ## What Did You Do Last Week?
 > Juan Felipe Restrepo 
 
