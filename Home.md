@@ -2,6 +2,8 @@
 
 <h1 align="center">DressYourSelf</h1> 
 <p align="center"><img align="center" width="350" alt="Product Vision Board" src="./Images/Logo.png"></img></p>
+<p align="center"><img align="center" width="350" alt="Product Vision Board" src="./images_page/logo.png"></img></p>
+
 
 This project is a web product that allows people to store and try their clothes on virtually. It's also a project for the Integrator Project 1 course at EAFIT University and It's divided into 4 deliverables.
 
