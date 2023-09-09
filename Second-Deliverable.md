@@ -21,3 +21,5 @@
 ## 1.3 Data Model
 
 <p align="center"><img align="center" alt="Data Models" src="./Images/DataBase Models.png"></img></p>
+
+## 2. Mockups
