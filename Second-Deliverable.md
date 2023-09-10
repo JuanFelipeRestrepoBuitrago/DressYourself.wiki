@@ -22,4 +22,26 @@
 
 <p align="center"><img align="center" alt="Data Models" src="./Images/DataBase Models.png"></img></p>
 
-## 2. Mockups
+# 2. Mockups
+
+## 2.1 Home
+
+<p align="center"><img align="center" alt="Data Models" src="./Images/DnTwX5ZEAMq (1).png"></img></p>
+
+## 2.2 Sign In
+
+<p align="center"><img align="center" alt="Data Models" src="./Images/DnTwX5ZEAMq (2).png"></img></p>
+
+## 2.3 Sign Up
+
+<p align="center"><img align="center" alt="Data Models" src="./Images/DnTwX5ZEAMq.png"></img></p>
+
+## 2.4 Garments
+
+### 2.4.1 My Garments
+
+<p align="center"><img align="center" alt="Data Models" src="./Images/DnTwX5ZEAMq (4).png"></img></p>
+
+### 2.4.2 Add Garment
+
+<p align="center"><img align="center" alt="Data Models" src="./Images/DnTwX5ZEAMq (3).png"></img></p>
