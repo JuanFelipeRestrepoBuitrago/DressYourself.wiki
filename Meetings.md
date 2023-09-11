@@ -147,21 +147,21 @@ The week was covered from August 21<sup>th</sup> to August 25<sup>th</sup>. Addi
 The week was covered from August 28<sup>th</sup> to September 1<sup>th</sup>. Additionally, this was the inaugural weekly meeting, and it was held on Wednesday, August 30<sup>th</sup>.
 ## What Did You Do Last Week?
 > Juan Felipe Restrepo 
--
+- I have successfully completed the 'add garments' requirement done, and it works correctly.
 > Tomas Pineda
 -
 > Kevin Quiroz
 - I finished the requirement to upload images.
 ## Did You Have any Problems?
 > Juan Felipe Restrepo 
--
+- I didn't encounter any problems.
 > Tomas Pineda
 -
 > Kevin Quiroz
 - I had some problems making my requirement responsive.
 ## What are You Going to Do Next Week?
 > Juan Felipe Restrepo 
--
+- I'm going to focus on the garments CRUD requirement.
 > Tomas Pineda
 -
 > Kevin Quiroz
@@ -169,14 +169,14 @@ The week was covered from August 28<sup>th</sup> to September 1<sup>th</sup>. Ad
 
 # Weekly 7
 ## Period of Time
-The week was covered from September 4<sup>th</sup> to September 8<sup>th</sup>. Additionally, this was the inaugural weekly meeting, and it was held on Wednesday, August 16<sup>th</sup>.
+The week was covered from September 4<sup>th</sup> to September 8<sup>th</sup>. Additionally, this was the inaugural weekly meeting, and it was held on Wednesday, September 6<sup>th</sup>.
 ## What Did You Do Last Week?
 > Juan Felipe Restrepo 
-
+- I have successfully finished the garments CRUD requirement. 
 ## Did You Have any Problems?
 > Juan Felipe Restrepo
-
+- I didn't encounter any problems.
 ## What are You Going to Do Next Week?
 > Juan Felipe Restrepo
-
+- I'm going to start working on my next sprint requirement which is the add outfits requirement. 
 <br>
