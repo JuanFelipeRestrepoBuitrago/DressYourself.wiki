@@ -149,21 +149,21 @@ The week was covered from August 28<sup>th</sup> to September 1<sup>th</sup>. Ad
 > Juan Felipe Restrepo 
 - I have successfully completed the 'add garments' requirement done, and it works correctly.
 > Tomas Pineda
--
+- I started working on the requirement of CRUD of outfits.
 > Kevin Quiroz
 - I finished the requirement to upload images.
 ## Did You Have any Problems?
 > Juan Felipe Restrepo 
 - I didn't encounter any problems.
 > Tomas Pineda
--
+- I didnt have problems.
 > Kevin Quiroz
 - I had some problems making my requirement responsive.
 ## What are You Going to Do Next Week?
 > Juan Felipe Restrepo 
 - I'm going to focus on the garments CRUD requirement.
 > Tomas Pineda
--
+- I will finish the important details of CRUD of outfits.
 > Kevin Quiroz
 - I'm going to start working a little on the visual part of the page.
 
@@ -173,10 +173,16 @@ The week was covered from September 4<sup>th</sup> to September 8<sup>th</sup>. 
 ## What Did You Do Last Week?
 > Juan Felipe Restrepo 
 - I have successfully finished the garments CRUD requirement. 
+> Tomas Pineda
+- I finished the main part of  the outfit CRUD.
 ## Did You Have any Problems?
 > Juan Felipe Restrepo
 - I didn't encounter any problems.
+> Tomas Pineda
+- No problems at all.
 ## What are You Going to Do Next Week?
 > Juan Felipe Restrepo
 - I'm going to start working on my next sprint requirement which is the add outfits requirement. 
+> Tomas Pineda
+- I will start another important requirement according to what we have advance.
 <br>
