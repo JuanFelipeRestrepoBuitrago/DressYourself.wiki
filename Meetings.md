@@ -174,15 +174,20 @@ The week was covered from September 4<sup>th</sup> to September 8<sup>th</sup>. 
 > Juan Felipe Restrepo 
 - I have successfully finished the garments CRUD requirement. 
 > Tomas Pineda
-- I finished the main part of  the outfit CRUD.
+- I finished the main part of the outfit CRUD.
+> Kevin Quiroz
+- I organized and edited some things about the visual aspect of the page.
 ## Did You Have any Problems?
 > Juan Felipe Restrepo
 - I didn't encounter any problems.
 > Tomas Pineda
 - No problems at all.
+> Kevin Quiroz
+- I had no problems this week.
 ## What are You Going to Do Next Week?
 > Juan Felipe Restrepo
 - I'm going to start working on my next sprint requirement which is the add outfits requirement. 
 > Tomas Pineda
 - I will start another important requirement according to what we have advance.
-<br>
+> Kevin Quiroz
+- I'm going to start planning and making my next requirement.
