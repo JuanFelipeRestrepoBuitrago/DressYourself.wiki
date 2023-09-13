@@ -46,3 +46,5 @@
 <p align="center"><img align="center" alt="Data Models" src="./Images/DnTwX5ZEAMq (3).png"></img></p>
 
 # 3. Video
+> [Link](https://youtu.be/7mwqGJmIcAA)
+
