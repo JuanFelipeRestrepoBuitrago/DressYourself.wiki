@@ -9,6 +9,11 @@ This page works as the repository for all the gathered information from each wee
 - [Weekly 5](#weekly-5)
 - [Weekly 6](#weekly-6)
 - [Weekly 7](#weekly-7)
+- [Weekly 8](#weekly-8)
+- [Weekly 9](#weekly-9)
+- [Weekly 10](#weekly-10)
+- [Weekly 11](#weekly-11)
+- [Weekly 12](#weekly-12)
 
 
 
@@ -191,3 +196,28 @@ The week was covered from September 4<sup>th</sup> to September 8<sup>th</sup>. 
 - I will start another important requirement according to what we have advance.
 > Kevin Quiroz
 - I'm going to start planning and making my next requirement.
+
+# Weekly 8
+## Period of Time
+The week was covered from September 11<sup>th</sup> to September 15<sup>th</sup>. Additionally, this was the inaugural weekly meeting, and it was held on Wednesday, September 13<sup>th</sup>.
+## What Did You Do Last Week?
+> Juan Felipe Restrepo 
+- I initiated the 'add outfits' requirement that was assigned to me.
+> Tomas Pineda
+- 
+> Kevin Quiroz
+- 
+## Did You Have any Problems?
+> Juan Felipe Restrepo
+- 
+> Tomas Pineda
+- 
+> Kevin Quiroz
+- 
+## What are You Going to Do Next Week?
+> Juan Felipe Restrepo
+- 
+> Tomas Pineda
+- 
+> Kevin Quiroz
+- 
