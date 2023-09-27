@@ -21,7 +21,7 @@ This page works as the repository for all the gathered information from each wee
 
 # Weekly 1
 ## Period of Time
-The first week was covered from July 24<sup>th</sup> to July 28<sup>th</sup>. Additionally, this was the inaugural weekly meeting, and it was held on Wednesday, July 26<sup>th</sup>.
+The first week was covered from July 24<sup>th</sup> to July 28<sup>th</sup>. Additionally, it was held on Wednesday, July 26<sup>th</sup>.
 
 ## What Did You Do Last Week?
 > Juan Felipe Restrepo
@@ -43,7 +43,7 @@ The first week was covered from July 24<sup>th</sup> to July 28<sup>th</sup>. Ad
 
 # Weekly 2
 ## Period of Time
-The week was covered from July 31<sup>st</sup> to August 4<sup>th</sup>. Additionally, this was the inaugural weekly meeting, and it was held on Wednesday, August 3 <sup>rd</sup>.
+The week was covered from July 31<sup>st</sup> to August 4<sup>th</sup>. Additionally, it was held on Wednesday, August 3 <sup>rd</sup>.
 
 ## What Did You Do Last Week?
 > Juan Felipe Restrepo
@@ -70,7 +70,7 @@ The week was covered from July 31<sup>st</sup> to August 4<sup>th</sup>. Additio
 
 # Weekly 3
 ## Period of Time
-The week was covered from August 7<sup>th</sup> to August 11<sup>th</sup>. Additionally, this was the inaugural weekly meeting, and it was held on Wednesday, August 9<sup>th</sup>.
+The week was covered from August 7<sup>th</sup> to August 11<sup>th</sup>. Additionally, it was held on Wednesday, August 9<sup>th</sup>.
 
 ## What Did You Do Last Week?
 > Juan Felipe Restrepo
@@ -98,7 +98,7 @@ The week was covered from August 7<sup>th</sup> to August 11<sup>th</sup>. Addit
 
 # Weekly 4
 ## Period of Time
-The week was covered from August 14<sup>th</sup> to August 18<sup>th</sup>. Additionally, this was the inaugural weekly meeting, and it was held on Wednesday, August 16<sup>th</sup>.
+The week was covered from August 14<sup>th</sup> to August 18<sup>th</sup>. Additionally, it was held on Wednesday, August 16<sup>th</sup>.
 
 ## What Did You Do Last Week?
 > Juan Felipe Restrepo 
@@ -124,7 +124,7 @@ The week was covered from August 14<sup>th</sup> to August 18<sup>th</sup>. Addi
 
 # Weekly 5
 ## Period of Time
-The week was covered from August 21<sup>th</sup> to August 25<sup>th</sup>. Additionally, this was the inaugural weekly meeting, and it was held on Wednesday, August 23<sup>rd</sup>.
+The week was covered from August 21<sup>th</sup> to August 25<sup>th</sup>. Additionally, it was held on Wednesday, August 23<sup>rd</sup>.
 ## What Did You Do Last Week?
 > Juan Felipe Restrepo 
 - I began working on the login section or login requirement, but I discussed with Tomás, and we agreed that I am going to handle the 'add garments' requirement.
@@ -149,7 +149,7 @@ The week was covered from August 21<sup>th</sup> to August 25<sup>th</sup>. Addi
 - I will continue working on the requirement to upload images.
 # Weekly 6
 ## Period of Time
-The week was covered from August 28<sup>th</sup> to September 1<sup>th</sup>. Additionally, this was the inaugural weekly meeting, and it was held on Wednesday, August 30<sup>th</sup>.
+The week was covered from August 28<sup>th</sup> to September 1<sup>th</sup>. Additionally, it was held on Wednesday, August 30<sup>th</sup>.
 ## What Did You Do Last Week?
 > Juan Felipe Restrepo 
 - I have successfully completed the 'add garments' requirement done, and it works correctly.
@@ -174,7 +174,7 @@ The week was covered from August 28<sup>th</sup> to September 1<sup>th</sup>. Ad
 
 # Weekly 7
 ## Period of Time
-The week was covered from September 4<sup>th</sup> to September 8<sup>th</sup>. Additionally, this was the inaugural weekly meeting, and it was held on Wednesday, September 6<sup>th</sup>.
+The week was covered from September 4<sup>th</sup> to September 8<sup>th</sup>. Additionally, it was held on Wednesday, September 6<sup>th</sup>.
 ## What Did You Do Last Week?
 > Juan Felipe Restrepo 
 - I have successfully finished the garments CRUD requirement. 
@@ -199,7 +199,7 @@ The week was covered from September 4<sup>th</sup> to September 8<sup>th</sup>. 
 
 # Weekly 8
 ## Period of Time
-The week was covered from September 11<sup>th</sup> to September 15<sup>th</sup>. Additionally, this was the inaugural weekly meeting, and it was held on Wednesday, September 13<sup>th</sup>.
+The week was covered from September 11<sup>th</sup> to September 15<sup>th</sup>. Additionally, it was held on Wednesday, September 13<sup>th</sup>.
 ## What Did You Do Last Week?
 > Juan Felipe Restrepo 
 - I initiated the 'add outfits' requirement that was assigned to me.
@@ -209,14 +209,39 @@ The week was covered from September 11<sup>th</sup> to September 15<sup>th</sup>
 - 
 ## Did You Have any Problems?
 > Juan Felipe Restrepo
-- 
+- Yes, I don't know which way is the best to retrieve all the garments of a specific category, I'm considering using a modal. 
 > Tomas Pineda
 - 
 > Kevin Quiroz
 - 
 ## What are You Going to Do Next Week?
 > Juan Felipe Restrepo
+- I am going to conduct some research to find the best way to address the problem I mentioned.
+> Tomas Pineda
 - 
+> Kevin Quiroz
+- 
+
+# Weekly 9
+## Period of Time
+The week was covered from September 18<sup>th</sup> to September 22<sup>nd</sup>. Additionally, it was held on Wednesday, September 20<sup>th</sup>.
+## What Did You Do Last Week?
+> Juan Felipe Restrepo 
+- I did some research, and I think I will handle the garments retrieval with modals.
+> Tomas Pineda
+- 
+> Kevin Quiroz
+- 
+## Did You Have any Problems?
+> Juan Felipe Restrepo
+- I just need to look for information on how to create modals in HTML and CSS.
+> Tomas Pineda
+- 
+> Kevin Quiroz
+- 
+## What are You Going to Do Next Week?
+> Juan Felipe Restrepo
+- I'm going to try out modals, and if possible, implement them in the 'add outfits' requirement.
 > Tomas Pineda
 - 
 > Kevin Quiroz
