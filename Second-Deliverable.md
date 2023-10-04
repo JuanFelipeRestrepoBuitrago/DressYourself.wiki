@@ -5,7 +5,6 @@
 - [1.1 Deployment Diagram](#11-deployment-diagram)
 - [1.2 Component Diagram](#12-component-diagram)
 - [1.3 Data Mode](#13-data-model)
-- [1.4 Definitions](#14-definitions)
 - [2. Mockups](#2-mockups)
 - [3. Video](#3-video)
 
@@ -45,3 +44,7 @@
 ### 2.4.2 Add Garment
 
 <p align="center"><img align="center" alt="Data Models" src="./Images/DnTwX5ZEAMq (3).png"></img></p>
+
+# 3. Video
+> [Link](https://youtu.be/7mwqGJmIcAA)
+
