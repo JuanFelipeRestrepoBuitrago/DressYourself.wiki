@@ -1,11 +1,11 @@
-<h1 align="center">Second Deliverable</h1>
+<h1 align="center">Third Deliverable</h1>
 
 # Contents Table
 - [1. Architecture & Data](#1-architecture-&-data)
 - [1.1 Deployment Diagram](#11-deployment-diagram)
 - [1.2 Component Diagram](#12-component-diagram)
 - [1.3 Data Mode](#13-data-model)
-- [2. Mockups](#2-mockups)
+- [2. Corporate Image](#2-mockups)
 - [3. Video](#3-video)
 
 # 1. Architecture & Data
