@@ -204,21 +204,21 @@ The week was covered from September 11<sup>th</sup> to September 15<sup>th</sup>
 > Juan Felipe Restrepo 
 - I initiated the 'add outfits' requirement that was assigned to me.
 > Tomas Pineda
-- 
+- I worked on some details of the requirement outfits CRUD.
 > Kevin Quiroz
 - 
 ## Did You Have any Problems?
 > Juan Felipe Restrepo
 - Yes, I don't know which way is the best to retrieve all the garments of a specific category, I'm considering using a modal. 
 > Tomas Pineda
-- 
+- No problems at all.
 > Kevin Quiroz
 - 
 ## What are You Going to Do Next Week?
 > Juan Felipe Restrepo
 - I am going to conduct some research to find the best way to address the problem I mentioned.
 > Tomas Pineda
-- 
+- Finish the front of crud outfits.
 > Kevin Quiroz
 - 
 
@@ -229,20 +229,20 @@ The week was covered from September 18<sup>th</sup> to September 22<sup>nd</sup>
 > Juan Felipe Restrepo 
 - I did some research, and I think I will handle the garments retrieval with modals.
 > Tomas Pineda
-- 
+- With Kevins help I worked on the template of the outfits crud improving the visual aspects.
 > Kevin Quiroz
 - 
 ## Did You Have any Problems?
 > Juan Felipe Restrepo
 - I just need to look for information on how to create modals in HTML and CSS.
 > Tomas Pineda
-- 
+- I didn´t.
 > Kevin Quiroz
 - 
 ## What are You Going to Do Next Week?
 > Juan Felipe Restrepo
 - I'm going to try out modals, and if possible, implement them in the 'add outfits' requirement.
 > Tomas Pineda
-- 
+- I will start other important requierements that will add value to the final product.
 > Kevin Quiroz
 - 
