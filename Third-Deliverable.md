@@ -29,7 +29,9 @@
 
 ## 2.3 Abstraction 
 
-## 2.4 Mockups
+## 2.4 Background (Graphics elements)
+
+## 2.5 Mockups
 
 ### Home
 
