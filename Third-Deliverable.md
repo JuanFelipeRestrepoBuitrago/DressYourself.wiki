@@ -20,3 +20,33 @@
 ## 1.3 Data Model
 
 <p align="center"><img align="center" alt="Data Models" src="./Images/DataBase Models.png"></img></p>
+
+# 2. Corporate Image
+
+## 2.1 Logo
+
+## 2.2 Slogan
+
+## 2.3 Abstraction 
+
+## 2.4 Mockups
+
+### Home
+
+### New Home
+
+### Sign In
+
+### Sign Up
+
+### Garments
+
+### Add Garments
+
+### Outfits
+
+### Add Outfits
+
+# 3. Video
+
+
