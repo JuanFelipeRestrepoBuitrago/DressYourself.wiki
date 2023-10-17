@@ -246,3 +246,103 @@ The week was covered from September 18<sup>th</sup> to September 22<sup>nd</sup>
 - I will start other important requierements that will add value to the final product.
 > Kevin Quiroz
 - I will start working on my next requirement and also research the application of AI on our project.
+
+# Weekly 10
+## Period of Time
+The week was covered from September 25<sup>th</sup> to September 29<sup>th</sup>. Additionally, it was held on Wednesday, September 27<sup>th</sup>.
+## What Did You Do Last Week?
+> Juan Felipe Restrepo 
+- I manage to implement the modals in the 'add outfits' requirement.
+> Tomas Pineda
+- 
+> Kevin Quiroz
+- 
+## Did You Have any Problems?
+> Juan Felipe Restrepo
+- No, I didn't have any problems.
+> Tomas Pineda
+- 
+> Kevin Quiroz
+- 
+## What are You Going to Do Next Week?
+> Juan Felipe Restrepo
+- I will start working on the events handling in order to make modals functional.
+> Tomas Pineda
+- 
+> Kevin Quiroz
+- 
+
+# Weekly 11
+## Period of Time
+The week was covered from October 2<sup>nd</sup> to October 6<sup>th</sup>. Additionally, it was held on Wednesday, October 4<sup>th</sup>.
+## What Did You Do Last Week?
+> Juan Felipe Restrepo 
+- I fixed some css issues and added some things to the frontend of the 'add outfits' requirement that were missing. The things that I said I was going to do this week are not done yet, so I will do them next week.
+> Tomas Pineda
+- 
+> Kevin Quiroz
+- 
+## Did You Have any Problems?
+> Juan Felipe Restrepo
+- No, I didn't have any problems.
+> Tomas Pineda
+- 
+> Kevin Quiroz
+- 
+## What are You Going to Do Next Week?
+> Juan Felipe Restrepo
+- I will start working on the events handling in order to make modals functional.
+> Tomas Pineda
+- 
+> Kevin Quiroz
+- 
+
+# Weekly 12
+## Period of Time
+The week was covered from October 9<sup>th</sup> to October 13<sup>th</sup>. Additionally, it was held on Wednesday, October 11<sup>th</sup>.
+## What Did You Do Last Week?
+> Juan Felipe Restrepo 
+- I implemented the events handling in order to make modals functional.
+> Tomas Pineda
+- 
+> Kevin Quiroz
+- 
+## Did You Have any Problems?
+> Juan Felipe Restrepo
+- Yes, some events were not working properly, but I managed to fix them.
+> Tomas Pineda
+- 
+> Kevin Quiroz
+- 
+## What are You Going to Do Next Week?
+> Juan Felipe Restrepo
+- I will assure that the outfits are being added correctly to the database.
+> Tomas Pineda
+- 
+> Kevin Quiroz
+- 
+
+# Weekly 13
+## Period of Time
+The week was covered from October 16<sup>th</sup> to October 20<sup>th</sup>. Additionally, it was held on Wednesday, October 18<sup>th</sup>.
+## What Did You Do Last Week?
+> Juan Felipe Restrepo 
+- I successfully finished the 'add outfits' requirement. I reach the goal of the sprint. I manage to give users the ability to add outfits to the database.
+> Tomas Pineda
+- 
+> Kevin Quiroz
+- 
+## Did You Have any Problems?
+> Juan Felipe Restrepo
+- Yes, images were not being added to the database, but I managed to fix it. It was a problem with the input form names.
+> Tomas Pineda
+- 
+> Kevin Quiroz
+- 
+## What are You Going to Do Next Week?
+> Juan Felipe Restrepo
+- I will start looking for information about how to implement the AI in our project. How to use the AI to merge images.
+> Tomas Pineda
+- 
+> Kevin Quiroz
+- 
