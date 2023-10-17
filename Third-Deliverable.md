@@ -25,29 +25,53 @@
 
 ## 2.1 Logo
 
+<p align="center" style="width:100%"><img align="center" style="height:300px;width:300px" alt="Logo" src="./Images/Logo.png"></img></p>
+
 ## 2.2 Slogan
+
+<p align="center" style="width:100%"><img align="center" style="height:300px;width:300px" alt="Slogan" src="./Images/Slogan.png"></img></p>
 
 ## 2.3 Abstraction 
 
+<p align="center" style="width:100%"><img align="center" style="height:300px;width:300px" alt="Abstraction" src="./Images/Abstration.png"></img></p>
+
 ## 2.4 Background (Graphics elements)
+
+<p align="center" style="width:100%"><img align="center" style="height:300px;width:300px" alt="Background" src="./Images/Background.gif"></img></p>
 
 ## 2.5 Mockups
 
 ### Home
 
+<p align="center" style="width:100%"><img align="center" alt="Home" src="./Images/Home.png"></img></p>
+
 ### New Home
+
+<p align="center" style="width:100%"><img align="center" alt="New Home" src="./Images/New_home.png"></img></p>
 
 ### Sign In
 
+<p align="center" style="width:100%"><img align="center" alt="Sign In" src="./Images/Signin.png"></img></p>
+
 ### Sign Up
+
+<p align="center" style="width:100%"><img align="center" alt="Sign Up" src="./Images/Signup.png"></img></p>
 
 ### Garments
 
+<p align="center" style="width:100%"><img align="center" alt="Garments" src="./Images/Garments.png"></img></p>
+
 ### Add Garments
+
+<p align="center" style="width:100%"><img align="center" alt="Add Garments" src="./Images/Add_garments.png"></img></p>
 
 ### Outfits
 
+<p align="center" style="width:100%"><img align="center" alt="Outfits" src="./Images/Outfits.png"></img></p>
+
 ### Add Outfits
+
+<p align="center" style="width:100%"><img align="center" alt="Add Outfits" src="./Images/Add_outfits.png"></img></p>
 
 # 3. Video
 
