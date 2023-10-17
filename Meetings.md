@@ -206,43 +206,43 @@ The week was covered from September 11<sup>th</sup> to September 15<sup>th</sup>
 > Tomas Pineda
 - I worked on some details of the requirement outfits CRUD.
 > Kevin Quiroz
-- 
+- I began to plan how I was going to do the assigned requirement, create a new home for registered users
 ## Did You Have any Problems?
 > Juan Felipe Restrepo
 - Yes, I don't know which way is the best to retrieve all the garments of a specific category, I'm considering using a modal. 
 > Tomas Pineda
 - No problems at all.
 > Kevin Quiroz
-- 
+-  I did not have problems.
 ## What are You Going to Do Next Week?
 > Juan Felipe Restrepo
 - I am going to conduct some research to find the best way to address the problem I mentioned.
 > Tomas Pineda
 - Finish the front of crud outfits.
 > Kevin Quiroz
-- 
+- I will start working on my requirement.
 
 # Weekly 9
 ## Period of Time
 The week was covered from September 18<sup>th</sup> to September 22<sup>nd</sup>. Additionally, it was held on Wednesday, September 20<sup>th</sup>.
 ## What Did You Do Last Week?
 > Juan Felipe Restrepo 
-- I did some research, and I think I will handle the garments retrieval with modals.
+- I did some research, and I think I will handle the garment retrieval with modals.
 > Tomas Pineda
-- With Kevins help I worked on the template of the outfits crud improving the visual aspects.
+- With Kevin's help I worked on the template of the outfits crud improving the visual aspects.
 > Kevin Quiroz
-- 
+- I worked on my requirement which I finished satisfactorily, and then I helped Tomas with the visual part of his requirement
 ## Did You Have any Problems?
 > Juan Felipe Restrepo
-- I just need to look for information on how to create modals in HTML and CSS.
+- I just need to look for information on how to create models in HTML and CSS.
 > Tomas Pineda
 - I didn´t.
 > Kevin Quiroz
-- 
+- I had no problems, it only arose when helping Tomas, that a button had a fault and was fixed.
 ## What are You Going to Do Next Week?
 > Juan Felipe Restrepo
 - I'm going to try out modals, and if possible, implement them in the 'add outfits' requirement.
 > Tomas Pineda
 - I will start other important requierements that will add value to the final product.
 > Kevin Quiroz
-- 
+- I will start working on my next requirement and also research the application of AI on our project.
