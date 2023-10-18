@@ -254,21 +254,21 @@ The week was covered from September 25<sup>th</sup> to September 29<sup>th</sup>
 > Juan Felipe Restrepo 
 - I manage to implement the modals in the 'add outfits' requirement.
 > Tomas Pineda
-- 
+- I made some final corrections to the crud outfits.
 > Kevin Quiroz
 - 
 ## Did You Have any Problems?
 > Juan Felipe Restrepo
 - No, I didn't have any problems.
 > Tomas Pineda
-- 
+- Given so many assignments and exams, I had little time to make corrections.
 > Kevin Quiroz
 - 
 ## What are You Going to Do Next Week?
 > Juan Felipe Restrepo
 - I will start working on the events handling in order to make modals functional.
 > Tomas Pineda
-- 
+- I will do a little research on how you can send email messages.
 > Kevin Quiroz
 - 
 
@@ -279,21 +279,21 @@ The week was covered from October 2<sup>nd</sup> to October 6<sup>th</sup>. Addi
 > Juan Felipe Restrepo 
 - I fixed some css issues and added some things to the frontend of the 'add outfits' requirement that were missing. The things that I said I was going to do this week are not done yet, so I will do them next week.
 > Tomas Pineda
-- 
+- I worked mainly on delivery, focusing on retrospective of the project and giving us feedback.
 > Kevin Quiroz
 - 
 ## Did You Have any Problems?
 > Juan Felipe Restrepo
 - No, I didn't have any problems.
 > Tomas Pineda
-- 
+- No problems at all.
 > Kevin Quiroz
 - 
 ## What are You Going to Do Next Week?
 > Juan Felipe Restrepo
 - I will start working on the events handling in order to make modals functional.
 > Tomas Pineda
-- 
+- I will keep searching on information for the next requirement.
 > Kevin Quiroz
 - 
 
@@ -304,21 +304,21 @@ The week was covered from October 9<sup>th</sup> to October 13<sup>th</sup>. Add
 > Juan Felipe Restrepo 
 - I implemented the events handling in order to make modals functional.
 > Tomas Pineda
-- 
+- Since I had a trip, I didn't make much progress on the project.
 > Kevin Quiroz
 - 
 ## Did You Have any Problems?
 > Juan Felipe Restrepo
 - Yes, some events were not working properly, but I managed to fix them.
 > Tomas Pineda
-- 
+- I had no problems.
 > Kevin Quiroz
 - 
 ## What are You Going to Do Next Week?
 > Juan Felipe Restrepo
 - I will assure that the outfits are being added correctly to the database.
 > Tomas Pineda
-- 
+- I will start the requirement of modification of information by the user.
 > Kevin Quiroz
 - 
 
@@ -329,20 +329,20 @@ The week was covered from October 16<sup>th</sup> to October 20<sup>th</sup>. Ad
 > Juan Felipe Restrepo 
 - I successfully finished the 'add outfits' requirement. I reach the goal of the sprint. I manage to give users the ability to add outfits to the database.
 > Tomas Pineda
-- 
+- Start the password change with an email message.
 > Kevin Quiroz
 - 
 ## Did You Have any Problems?
 > Juan Felipe Restrepo
 - Yes, images were not being added to the database, but I managed to fix it. It was a problem with the input form names.
 > Tomas Pineda
-- 
+- I had problems getting django to access the account due to privacy issues.
 > Kevin Quiroz
 - 
 ## What are You Going to Do Next Week?
 > Juan Felipe Restrepo
 - I will start looking for information about how to implement the AI in our project. How to use the AI to merge images.
 > Tomas Pineda
-- 
+- I will continue working on these requirement.
 > Kevin Quiroz
 - 
