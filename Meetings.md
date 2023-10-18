@@ -1,4 +1,4 @@
-<h1 align="center">Meetings📣</h1>
+<h1 align="center">Meetings 📣</h1>
 This page works as the repository for all the gathered information from each weekly meeting. It's a progress history of our activities throughout each week until the project's completion. These weekly meetings were scheduled for Wednesdays. 
 
 # Content Table
@@ -256,21 +256,21 @@ The week was covered from September 25<sup>th</sup> to September 29<sup>th</sup>
 > Tomas Pineda
 - I made some final corrections to the crud outfits.
 > Kevin Quiroz
-- 
+- In the end I realized an error in the redirection of some buttons and I was working on this.
 ## Did You Have any Problems?
 > Juan Felipe Restrepo
 - No, I didn't have any problems.
 > Tomas Pineda
 - Given so many assignments and exams, I had little time to make corrections.
 > Kevin Quiroz
-- 
+- I did not have problems.
 ## What are You Going to Do Next Week?
 > Juan Felipe Restrepo
 - I will start working on the events handling in order to make modals functional.
 > Tomas Pineda
 - I will do a little research on how you can send email messages.
 > Kevin Quiroz
-- 
+- I will take advantage of the time to look for what can be improved in the visual part to finish this part.
 
 # Weekly 11
 ## Period of Time
@@ -281,21 +281,21 @@ The week was covered from October 2<sup>nd</sup> to October 6<sup>th</sup>. Addi
 > Tomas Pineda
 - I worked mainly on delivery, focusing on retrospective of the project and giving us feedback.
 > Kevin Quiroz
-- 
+- I was seeing what I could improve in the visual part of all the previous requirements, so I was able to find the points that I needed to improve.
 ## Did You Have any Problems?
 > Juan Felipe Restrepo
 - No, I didn't have any problems.
 > Tomas Pineda
 - No problems at all.
 > Kevin Quiroz
-- 
+- I did not have problems.
 ## What are You Going to Do Next Week?
 > Juan Felipe Restrepo
 - I will start working on the events handling in order to make modals functional.
 > Tomas Pineda
 - I will keep searching on information for the next requirement.
 > Kevin Quiroz
-- 
+- Fix all the visual points that I had previously identified.
 
 # Weekly 12
 ## Period of Time
@@ -306,21 +306,21 @@ The week was covered from October 9<sup>th</sup> to October 13<sup>th</sup>. Add
 > Tomas Pineda
 - Since I had a trip, I didn't make much progress on the project.
 > Kevin Quiroz
-- 
+- I just improved all the visual parts of the previous requirements.
 ## Did You Have any Problems?
 > Juan Felipe Restrepo
 - Yes, some events were not working properly, but I managed to fix them.
 > Tomas Pineda
 - I had no problems.
 > Kevin Quiroz
-- 
+- I had some problems identifying things in the CSS since I had not developed it myself and it took me a while to understand the logic of my colleagues, but thanks to the excellent communication, it was a minor problem.
 ## What are You Going to Do Next Week?
 > Juan Felipe Restrepo
 - I will assure that the outfits are being added correctly to the database.
 > Tomas Pineda
 - I will start the requirement of modification of information by the user.
 > Kevin Quiroz
-- 
+- I'll start thinking about how to develop the following requirement
 
 # Weekly 13
 ## Period of Time
@@ -331,18 +331,18 @@ The week was covered from October 16<sup>th</sup> to October 20<sup>th</sup>. Ad
 > Tomas Pineda
 - Start the password change with an email message.
 > Kevin Quiroz
-- 
+- Since I was on vacation and studying for other subjects, I couldn't dedicate much time to the project.
 ## Did You Have any Problems?
 > Juan Felipe Restrepo
 - Yes, images were not being added to the database, but I managed to fix it. It was a problem with the input form names.
 > Tomas Pineda
 - I had problems getting django to access the account due to privacy issues.
 > Kevin Quiroz
-- 
+- I did not have problems
 ## What are You Going to Do Next Week?
 > Juan Felipe Restrepo
 - I will start looking for information about how to implement the AI in our project. How to use the AI to merge images.
 > Tomas Pineda
 - I will continue working on these requirement.
 > Kevin Quiroz
-- 
+- I'll start thinking about how to develop the following requirement
