@@ -5,7 +5,7 @@
 - [1.1 Deployment Diagram](#11-deployment-diagram)
 - [1.2 Component Diagram](#12-component-diagram)
 - [1.3 Data Mode](#13-data-model)
-- [2. Corporate Image](#2-mockups)
+- [2. Corporate Image](#2-corporate-image)
 - [3. Video](#3-video)
 
 # 1. Architecture & Data
