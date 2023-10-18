@@ -74,5 +74,5 @@
 <p align="center" style="width:100%"><img align="center" alt="Add Outfits" src="./Images/Add_outfits.png"></img></p>
 
 # 3. Video
-
+> [Link](https://youtu.be/noofWy0F6vk)
 
