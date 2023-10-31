@@ -10,6 +10,7 @@ This project is a web product that allows people to store and try their clothes 
 
 - [Deliverable 1](https://github.com/JuanFelipeRestrepoBuitrago/DressYourself/wiki/First-Deliverable)
 - [Deliverable 2](https://github.com/JuanFelipeRestrepoBuitrago/DressYourself/wiki/Second-Deliverable)
+- [Deliverable 3](https://github.com/JuanFelipeRestrepoBuitrago/DressYourself/wiki/Third-Deliverable)
 - [Homeworks](https://github.com/JuanFelipeRestrepoBuitrago/DressYourself/wiki/Homeworks)
 - [Meetings](https://github.com/JuanFelipeRestrepoBuitrago/DressYourself/wiki/Meetings)
 
