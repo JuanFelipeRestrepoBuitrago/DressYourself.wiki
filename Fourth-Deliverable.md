@@ -17,8 +17,14 @@
 # 3. System Design
 ## 3.1 Logic View
 ## 3.2 Data Model
+
+<p align="center"><img align="center" alt="Data Models" src="./Images/DataBase Models.png"></img></p>
+
 ## 3.3 Implementation View
 ## 3.4 Deployment View
+
+<p align="center"><a href="https://miro.com/app/board/uXjVMp1FiHc=/?share_link_id=727724497090"><img align="center" alt="Data Models" src="./Images/Deployment Diagram.jpg"></img></a></p>
+
 # 4. Usability Analysis
 # 5. Future Work
 # 6. Video
