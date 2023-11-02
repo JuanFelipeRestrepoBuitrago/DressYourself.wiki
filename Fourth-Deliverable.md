@@ -16,6 +16,9 @@
 # 2. Poster
 # 3. System Design
 ## 3.1 Logic View
+
+<p align="center"><img align="center" alt="Data Models" src="./Images/Diagrama de Clases.png"></img></p>
+
 ## 3.2 Data Model
 
 <p align="center"><img align="center" alt="Data Models" src="./Images/DataBase Models.png"></img></p>
