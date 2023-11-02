@@ -30,9 +30,11 @@
 
 # 4. Usability Analysis
 # 5. Future Work
-The first feature we could upgrade in DressYourself is the images joining process. Currently, we are using a library to merge images using an the original image and a mask image; however, the result is not perfect. We could enhance this aspect by implementing a machine learning algorithm for images merging. This algorithm could be trained with a large dataset of images and learn how to join them in a more optimal manner. 
+The first and most important feature we could upgrade in DressYourself is the images joining process. Currently, we are using a library to merge images using an the original image and a mask image; however, the result is not perfect. We could enhance this aspect by implementing a machine learning algorithm for images merging. This algorithm could be trained with a large dataset of images and learn how to join them in a more optimal manner without need of a mask image. 
 
 Another potential upgrade for the future is not an application's functional requirement, but the way of navigation. Currently, there is just a navbar and it's not as pretty as we would want. The idea is to implement a more intuitive and prettier navigation system.
+
+Taking requirements and features we don't implement, the most relevant feature or section to work in is the outfits social media. This consists that every user could set an outfit as private or public so other users can view this outfit and even save it.
 # 6. Video
 
 
