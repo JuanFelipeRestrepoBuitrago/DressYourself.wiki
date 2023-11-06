@@ -59,7 +59,10 @@ FR25 | The system should be able to create a description for each garment. | YES
 <p align="center"><img align="center" alt="Data Models" src="./Images/DataBase Models.png"></img></p>
 
 ## 3.3 Implementation View
-## 3.4 Deployment View
+![Captura de pantalla (151)](https://github.com/JuanFelipeRestrepoBuitrago/DressYourself/assets/104210520/3205e399-c916-4df2-8a75-d733d2202097)
+View
+## 3.4 Deployment 
+
 
 <p align="center"><a href="https://miro.com/app/board/uXjVMp1FiHc=/?share_link_id=727724497090"><img align="center" alt="Data Models" src="./Images/Deployment Diagram.jpg"></img></a></p>
 
