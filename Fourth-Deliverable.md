@@ -85,6 +85,7 @@ When uploading images, allow you to slide the images. | We can use a CSS functio
 
 </body>
 </html>
+
 # 5. Future Work
 The first and most important feature we could upgrade in DressYourself is the images joining process. Currently, we are using a library to merge images using an the original image and a mask image; however, the result is not perfect. We could enhance this aspect by implementing a machine learning algorithm for images merging. This algorithm could be trained with a large dataset of images and learn how to join them in a more optimal manner without need of a mask image. 
 
