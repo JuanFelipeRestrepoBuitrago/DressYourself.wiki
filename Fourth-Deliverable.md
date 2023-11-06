@@ -60,13 +60,28 @@ FR25 | The system should be able to create a description for each garment. | YES
 
 ## 3.3 Implementation View
 ![Captura de pantalla (151)](https://github.com/JuanFelipeRestrepoBuitrago/DressYourself/assets/104210520/3205e399-c916-4df2-8a75-d733d2202097)
-View
+
 ## 3.4 Deployment 
 
 
 <p align="center"><a href="https://miro.com/app/board/uXjVMp1FiHc=/?share_link_id=727724497090"><img align="center" alt="Data Models" src="./Images/Deployment Diagram.jpg"></img></a></p>
 
 # 4. Usability Analysis
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-496c025b-7fff-24c8-22a3-097429e038aa"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Comment / Observation | Possible improvement action | Improvement implementation (Yes / No)
+-- | -- | --
+In Learn More: When you press this button it doesn't take you anywhere. | We can make that when someone press this button give a brief description of what the page is about. | No
+For convenience it would be good to add the function of slide the outfits | In the view of the outfits, use a rail that allows sliding of the images. | Yes
+Change Outfits name to Closet since it's a bit confusing | In the navigation bar, modify the name from outfits to closet so that it is more understandable. | Yes
+Allow not all fields to be mandatory in add outfits. | Modify the form and allow blank fields for add outfits. | Yes
+When uploading images, allow you to slide the images. | We can use a CSS function to allow sliding images for uploading images. | No
+
+</div></b><!--EndFragment-->
+</body>
+</html>
 # 5. Future Work
 The first and most important feature we could upgrade in DressYourself is the images joining process. Currently, we are using a library to merge images using an the original image and a mask image; however, the result is not perfect. We could enhance this aspect by implementing a machine learning algorithm for images merging. This algorithm could be trained with a large dataset of images and learn how to join them in a more optimal manner without need of a mask image. 
 
