@@ -13,6 +13,41 @@
 - [6. Video](#6-video)
 
 # 1. Project Requirements
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-7f02b7ac-7fff-8338-6af1-f96f9cfd71e9"><br /><br /><div dir="ltr" style="margin-left:-41.25pt;" align="left">
+
+Requirement identifier | Requitement | Developed
+-- | -- | --
+FR01 | The system shall provide the user with the ability to upload pictures to the system from their files, gallery or capture the picture directly. | YES
+FR02 | If a user wants to virtually try on his clothes, then the system should be able to join a user's picture of themselves and their clothes. | YES
+FR03 | When a user presses the button to save an uploaded garment, the system shall have the ability to store it in the user's closet after requesting the user for the garment's features. | YES
+FR04 | In case a closet view is implemented, the system shall provide the user with the ability to view, use and delete their garments from the closet. | YES
+FR05 | The system shall provide the user with the ability to create outfits with either stored or uploaded garments. | YES
+FR06 | In case an outfit creation feature is included, the system shall provide the user with the ability to store or save outfits in their closet after requesting the user for the outfit's features. | YES
+FR07 | While the user enables the feature, the system shall be capable of generating random outfits with the user's stored garments as daily recommendations. | NO
+FR08 | The system shall allow the user to generate random outfits after pressing a button. | YES
+FR09 | If a "generate random outfits" feature is implemented, the system could generate random outfits based on a user description or specification through natural language processing or a features form. | YES
+FR10 | In case a closet view is implemented, the system shall allow the user to view and delete any outfit in their closet that they have previously selected. | YES
+FR11 | In case a user hasn't registered in the system, the system shall provide the user with the ability to create an account. | YES
+FR12 | If the user has an account, the system shall provide the user with the ability to access their own account. No one must be able to access other users' accounts. | YES
+FR13 | If a calendar section is included, the system should provide the user with the ability to schedule an outfit for specific days of the week. | NO
+FR14 | The system could grant the user the ability to make their outfits public or private at the moment they are saving a recommended outfit or creating a new outfit. | NO
+FR15 | If the ability to make an outfit public or private is implemented, the system could grant users the ability to explore and view other users' public outfits. | NO
+FR16 | In case the deadline for an outfit comes, the system could notify the user with the scheduled outfit for today through email, text messages, or cellphone notifications. | NO
+FR17 | In case the "explore users' public outfits" feature is implemented, the system could provide users with the ability to save or remove those outfits from their closet. | NO
+FR18 | If the user wants to save time searching for a certain garment or outfit, the system shall provide users with the ability to search garments and outfits by words that are supposed to be in the product name or description. | YES
+FR19 | The system shall provide users with the ability to categorize garments and outfits into custom-defined categories (e.g., casual, formal, summer, winter, etc). | YES
+FR20 | The system should provide a recommendation feedback mechanism, allowing users to provide feedback on the accuracy and relevance of the outfit recommendations. | NO
+FR21 | The system shall support multiple languages to cater to a diverse user base. | NO
+FR22 | The system should have a user-friendly onboarding process to guide new users through the functionalities and features of the application. | YES
+FR23 | The system will have a different Home if the user is already registered and logs in. | YES
+FR24 | The system should provide the user with the ability to see and modify its own profile information and data. | YES
+FR25 | The system should be able to create a description for each garment. | YES
+
+</div></b><!--EndFragment-->
+</body>
+</html>
 # 2. Poster
 # 3. System Design
 ## 3.1 Logic View
