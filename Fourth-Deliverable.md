@@ -46,8 +46,10 @@ FR24 | The system should provide the user with the ability to see and modify its
 FR25 | The system should be able to create a description for each garment. | YES
 
 </div></b><!--EndFragment-->
+
 </body>
 </html>
+
 # 2. Poster
 # 3. System Design
 ## 3.1 Logic View
@@ -80,6 +82,7 @@ Allow not all fields to be mandatory in add outfits. | Modify the form and allow
 When uploading images, allow you to slide the images. | We can use a CSS function to allow sliding images for uploading images. | No
 
 </div></b><!--EndFragment-->
+
 </body>
 </html>
 # 5. Future Work
