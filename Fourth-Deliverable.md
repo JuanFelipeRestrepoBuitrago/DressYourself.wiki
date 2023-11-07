@@ -93,5 +93,4 @@ Another potential upgrade for the future is not an application's functional requ
 
 Taking requirements and features we don't implement, the most relevant feature or section to work in is the outfits social media. This consists that every user could set an outfit as private or public so other users can view this outfit and even save it.
 # 6. Video
-
-
+> [Link](https://youtu.be/9lj_aTBI4j0)
