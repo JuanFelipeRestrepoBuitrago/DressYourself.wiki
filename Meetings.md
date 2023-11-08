@@ -14,8 +14,7 @@ This page works as the repository for all the gathered information from each wee
 - [Weekly 10](#weekly-10)
 - [Weekly 11](#weekly-11)
 - [Weekly 12](#weekly-12)
-
-
+- [Weekly 13](#weekly-13)
 
 
 
