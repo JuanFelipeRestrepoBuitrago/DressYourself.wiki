@@ -51,7 +51,8 @@ FR25 | The system should be able to create a description for each garment. | YES
 </html>
 
 # 2. Poster
-<p align="center"><img align="center" alt="Poster" src=""></img></p>
+
+<p align="center"><img align="center" alt="Poster" src="./Images/Poster.jpeg"></img></p>
 
 # 3. System Design
 ## 3.1 Logic View
