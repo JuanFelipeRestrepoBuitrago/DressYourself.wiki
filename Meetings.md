@@ -353,21 +353,21 @@ The week was covered from October 16<sup>th</sup> to October 20<sup>th</sup>. Ad
 The week was covered from October 23<sup>th</sup> to October 27<sup>th</sup>. Additionally, it was held on Wednesday, October 25<sup>th</sup>.
 ## What Did You Do Last Week?
 > Juan Felipe Restrepo 
-- 
+- Last week we had a meeting with the teacher Juan David, and he proposed a solution to our problem. The solution is to use an AI to generate the garment's description and then with controlnet, generate the images from the garment's descriptions. 
 > Tomas Pineda
 - 
 > Kevin Quiroz
 - I was thinking about how to fulfill my requirement, I am working on it.
 ## Did You Have any Problems?
 > Juan Felipe Restrepo
-- 
+- I don't really know how to implement this solution in our project.
 > Tomas Pineda
 - 
 > Kevin Quiroz
 - I did not have problems
 ## What are You Going to Do Next Week?
 > Juan Felipe Restrepo
-- 
+- I'm going to try to understand it in order to implement it in our project. Besides, when the project is over I'm going to deploy it in google cloud. 
 > Tomas Pineda
 - 
 > Kevin Quiroz
@@ -378,14 +378,14 @@ The week was covered from October 23<sup>th</sup> to October 27<sup>th</sup>. Ad
 The week was covered from October 30<sup>th</sup> to November 3<sup>rd</sup>. Additionally, it was held on Wednesday, November 1<sup>st</sup>.
 ## What Did You Do Last Week?
 > Juan Felipe Restrepo 
-- 
+- I successfully implemented the AI to generate images in our project. This is the final weekly, I'm happy with the result obtained. 
 > Tomas Pineda
 - 
 > Kevin Quiroz
 - I worked and finished my requirement to randomly generate outfits, and I reviewed and organized some things in the visual parts that weren't right.
 ## Did You Have any Problems?
 > Juan Felipe Restrepo
-- 
+- The generation of the images is not as good as we thought. Nevertheless, it generates something, and I consider the requirement is over for now, the situation doesn't let us complete it as we expected. 
 > Tomas Pineda
 - 
 > Kevin Quiroz
@@ -393,7 +393,7 @@ The week was covered from October 30<sup>th</sup> to November 3<sup>rd</sup>. Ad
 
 ## What are You Going to Do Next Week?
 > Juan Felipe Restrepo
-- 
+- Nothing, enjoy our application.
 > Tomas Pineda
 - 
 > Kevin Quiroz
