@@ -15,6 +15,8 @@ This page works as the repository for all the gathered information from each wee
 - [Weekly 11](#weekly-11)
 - [Weekly 12](#weekly-12)
 - [Weekly 13](#weekly-13)
+- [Weekly 14](#weekly-14)
+- [Weekly 15](#weekly-15)
 
 
 
@@ -345,3 +347,53 @@ The week was covered from October 16<sup>th</sup> to October 20<sup>th</sup>. Ad
 - I will continue working on these requirement.
 > Kevin Quiroz
 - I'll start thinking about how to develop the following requirement
+
+# Weekly 14
+## Period of Time
+The week was covered from October 23<sup>th</sup> to October 27<sup>th</sup>. Additionally, it was held on Wednesday, October 25<sup>th</sup>.
+## What Did You Do Last Week?
+> Juan Felipe Restrepo 
+- 
+> Tomas Pineda
+- 
+> Kevin Quiroz
+- 
+## Did You Have any Problems?
+> Juan Felipe Restrepo
+- 
+> Tomas Pineda
+- 
+> Kevin Quiroz
+- I did not have problems
+## What are You Going to Do Next Week?
+> Juan Felipe Restrepo
+- 
+> Tomas Pineda
+- 
+> Kevin Quiroz
+- 
+
+# Weekly 15
+## Period of Time
+The week was covered from October 30<sup>th</sup> to November 3<sup>rd</sup>. Additionally, it was held on Wednesday, November 1<sup>st</sup>.
+## What Did You Do Last Week?
+> Juan Felipe Restrepo 
+- 
+> Tomas Pineda
+- 
+> Kevin Quiroz
+- 
+## Did You Have any Problems?
+> Juan Felipe Restrepo
+- 
+> Tomas Pineda
+- 
+> Kevin Quiroz
+- I did not have problems
+## What are You Going to Do Next Week?
+> Juan Felipe Restrepo
+- 
+> Tomas Pineda
+- 
+> Kevin Quiroz
+- 
