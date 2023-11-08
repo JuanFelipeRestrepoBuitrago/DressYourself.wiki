@@ -357,7 +357,7 @@ The week was covered from October 23<sup>th</sup> to October 27<sup>th</sup>. Ad
 > Tomas Pineda
 - 
 > Kevin Quiroz
-- 
+- I was thinking about how to fulfill my requirement, I am working on it.
 ## Did You Have any Problems?
 > Juan Felipe Restrepo
 - 
@@ -371,7 +371,7 @@ The week was covered from October 23<sup>th</sup> to October 27<sup>th</sup>. Ad
 > Tomas Pineda
 - 
 > Kevin Quiroz
-- 
+- I'm going to finish my last requirement and check that everything is fine in the visual part.
 
 # Weekly 15
 ## Period of Time
@@ -382,18 +382,19 @@ The week was covered from October 30<sup>th</sup> to November 3<sup>rd</sup>. Ad
 > Tomas Pineda
 - 
 > Kevin Quiroz
-- 
+- I worked and finished my requirement to randomly generate outfits, and I reviewed and organized some things in the visual parts that weren't right.
 ## Did You Have any Problems?
 > Juan Felipe Restrepo
 - 
 > Tomas Pineda
 - 
 > Kevin Quiroz
-- I did not have problems
+- Yes, I had a small problem since it did not save the outfits, but if I generated them, it was solved by deleting and creating my database again.
+
 ## What are You Going to Do Next Week?
 > Juan Felipe Restrepo
 - 
 > Tomas Pineda
 - 
 > Kevin Quiroz
-- 
+- The project has already been considered completed, in the coming weeks we can continue with it.
